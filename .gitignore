@@ -1,0 +1,6 @@
+*.pbix
+cache.abf
+.pbi/localSettings.json
+__pycache--/
+*.tmp
+.env
